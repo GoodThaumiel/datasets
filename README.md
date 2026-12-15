@@ -1,4 +1,12 @@
-# Multilingual telephone dialogue samples
+# 四语电话摘要数据生成方案与样本
+
+[OpenCode 全 Qwen 执行任务书](OpenCode_Draft_Data_40K.md) · [40K 生成配置](config/qwen_40k.json)
+
+任务书覆盖真实数据切分、防泄漏、对话生成、质量抽检、自然结束摘要和两种 MAL 评测模式。目标为阿拉伯语、英语、西班牙语、葡萄牙语各 10,000 条合格训练样本。
+
+在内部项目中将任务书和配置交给 OpenCode，按文档设置 `QWEN_HOST`。仅在需要加载本地权重时设置 `QWEN_MODEL_PATH`。真实语料、产品系统指令和服务凭据需从授权环境读取。下方 100 条样本仅供离线对照，不计入 40K 训练集或真实评测集。
+
+## Multilingual telephone dialogue samples
 
 [Download the 100 synthetic drafts](samples/raw_100_drafts.jsonl) · [SHA-256](samples/SHA256SUMS)
 

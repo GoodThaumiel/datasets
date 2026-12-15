@@ -1,0 +1,153 @@
+{
+  "run_name": "call_summary_draft_40k_v3_qwen",
+  "seed": 20261214,
+  "languages": [
+    "ar",
+    "en",
+    "es",
+    "pt"
+  ],
+  "accepted_per_language": 10000,
+  "length_bins_inclusive": {
+    "L1": [1200, 1599],
+    "L2": [1600, 1799],
+    "L3": [1800, 1899],
+    "L4": [1900, 2100]
+  },
+  "length_counts_per_language": {
+    "L1": 500,
+    "L2": 1000,
+    "L3": 1500,
+    "L4": 7000
+  },
+  "strategy_counts_per_language": {
+    "A": 4000,
+    "B": 2500,
+    "C": 2000,
+    "D": 1500
+  },
+  "real_test_goal": {
+    "ar": 200,
+    "en": 200,
+    "es": 50,
+    "pt": 40
+  },
+  "real_dev_goal": {
+    "ar": 50,
+    "en": 50,
+    "es": 15,
+    "pt": 10
+  },
+  "taxonomy_discovery_per_language": 500,
+  "category_exponent": 0.5,
+  "providers": {
+    "qw": {
+      "via": "gpu_service",
+      "host": "${QWEN_HOST}",
+      "expected_model": "Qwen3.6-35B-A3B",
+      "initial_shared_inflight": 1
+    }
+  },
+  "routes": {
+    "dedup_review": "qw",
+    "taxonomy": "qw",
+    "profile": "qw",
+    "plan_default": "python",
+    "plan_complex": "qw",
+    "raw": "qw",
+    "local_patch": "qw",
+    "judge": "qw",
+    "trace": "qw",
+    "allow_cross_provider_fallback": false
+  },
+  "slot_counts_per_language": {
+    "L1": {
+      "A": 200,
+      "B": 125,
+      "C": 100,
+      "D": 75
+    },
+    "L2": {
+      "A": 400,
+      "B": 250,
+      "C": 200,
+      "D": 150
+    },
+    "L3": {
+      "A": 600,
+      "B": 375,
+      "C": 300,
+      "D": 225
+    },
+    "L4": {
+      "A": 2800,
+      "B": 1750,
+      "C": 1400,
+      "D": 1050
+    }
+  },
+  "qw_raw": {
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "enable_thinking": false,
+    "ignore_eos": false,
+    "max_new_tokens": 3072
+  },
+  "transport_retries": 5,
+  "length_repair_limit": 1,
+  "teacher": {
+    "provider": "qw",
+    "name": "Qwen3.6-35B-A3B",
+    "temperature": 0,
+    "top_p": 1,
+    "enable_thinking": false,
+    "ignore_eos": false,
+    "initial_max_new_tokens": 400,
+    "retry_max_new_tokens": 1024
+  },
+  "eval": {
+    "max_new_tokens": 400,
+    "ignore_eos_modes": [
+      false,
+      true
+    ],
+    "serving_block_size": 8
+  },
+  "throughput": {
+    "probe_inflight": [
+      1,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "calibration_rows_per_language": 100,
+    "adaptive_backoff": true
+  },
+  "qw_profile": {
+    "temperature": 0,
+    "enable_thinking": false,
+    "max_new_tokens": 192
+  },
+  "qw_judge": {
+    "temperature": 0,
+    "enable_thinking": false,
+    "max_new_tokens": 160
+  },
+  "length_policy": {
+    "whole_dialogue_rewrites": 0,
+    "local_edit_max_s": 2600,
+    "calibration_window": 200,
+    "calibration_min_count": 20
+  },
+  "audit": {
+    "unit": "language_bucket_strategy",
+    "random_fraction": 0.05,
+    "escalated_fraction": 0.1,
+    "risk_fraction": 1,
+    "distribution_check_fraction": 1,
+    "leakage_screen_fraction": 1,
+    "export_blind_sample_count": 160
+  }
+}
