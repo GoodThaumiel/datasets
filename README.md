@@ -6,6 +6,8 @@
 
 在内部项目中将任务书和配置交给 OpenCode，按文档设置 `QWEN_HOST`。仅在需要加载本地权重时设置 `QWEN_MODEL_PATH`。真实语料、产品系统指令和服务凭据需从授权环境读取。下方 100 条样本仅供离线对照，不计入 40K 训练集或真实评测集。
 
+[OpenCode 推理排查与 DFlash2 A/B/C 训练任务书](OpenCode_DFlash2_ABC.md) 适用于已有 v3 数据和权重的内部环境。三组统一用 block8 训练，比较纯真实、纯合成和各半混合。纯合成 B 组另与已有 block16 的 v3 做同步数对照。
+
 ## Multilingual telephone dialogue samples
 
 [Download the 100 synthetic drafts](samples/raw_100_drafts.jsonl) · [SHA-256](samples/SHA256SUMS)
