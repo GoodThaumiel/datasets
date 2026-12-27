@@ -8,6 +8,8 @@
 
 [OpenCode 推理排查与 DFlash2 A/B/C 训练任务书](OpenCode_DFlash2_ABC.md) 适用于已有 v3 数据和权重的内部环境。三组统一用 block8 训练，比较纯真实、纯合成和各半混合。纯合成 B 组另与已有 block16 的 v3 做同步数对照。
 
+已有 A/B/C 训练结果时，请直接执行 [OpenCode 补充复核与合成验证集交叉评测](OpenCode_ABC_audit.md)。复算已有真实评测，补齐 A、B、C 和历史 v3 在 4,001 条合成验证样本上的 forced 与 natural 对照。仅补跑合成验证请求，不启动训练，正式 Test 继续封存。
+
 ## Multilingual telephone dialogue samples
 
 [Download the 100 synthetic drafts](samples/raw_100_drafts.jsonl) · [SHA-256](samples/SHA256SUMS)
