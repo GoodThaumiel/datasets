@@ -10,6 +10,8 @@
 
 已有 A/B/C 训练结果时，请直接执行 [OpenCode 补充复核与合成验证集交叉评测](OpenCode_ABC_audit.md)。复算已有真实评测，补齐 A、B、C 和历史 v3 在 4,001 条合成验证样本上的 forced 与 natural 对照。仅补跑合成验证请求，不启动训练，正式 Test 继续封存。
 
+已完成交叉评测时，请只执行 [OpenCode 只读勘误与离线复算](OpenCode_offline_corrections.md)。这一步使用已有记录，统一正文长度口径、核对来源组、按相同并发复算交互差，不发起新的推理或训练。
+
 ## Multilingual telephone dialogue samples
 
 [Download the 100 synthetic drafts](samples/raw_100_drafts.jsonl) · [SHA-256](samples/SHA256SUMS)
