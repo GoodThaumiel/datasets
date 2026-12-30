@@ -1,5 +1,7 @@
 # 四语电话摘要数据生成方案与样本
 
+**v4 试验完成后复核**　[OpenCode P0 推理一致性、统计勘误与 EQ 事实审计](OpenCode_v4_P0_audit.md) 适用于已有部分试验结果的内部环境。只执行该文件，复用现有样本，限定两卡探针和事实标注，不补量或训练。
+
 **v4 小规模试验**　[OpenCode 四语 2,400 条生成与评测任务书](OpenCode_v4_pilot_2400.md) 是独立入口。用 Qwen 与 DeepSeek 做同母本改写和扩写，加入 v3 同期对照，比较冻结 Target 的摘要分布及已有 A-e3 的接受表现。只执行该文件，完成后停止，不启动训练或 4 万条生产。
 
 [OpenCode 全 Qwen 执行任务书](OpenCode_Draft_Data_40K.md) · [40K 生成配置](config/qwen_40k.json)
