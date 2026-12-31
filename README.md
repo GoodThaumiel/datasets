@@ -1,5 +1,7 @@
 # 四语电话摘要数据生成方案与样本
 
+**三天 Selector 训练与验证**　[OpenCode 双卡 72 小时任务书](OpenCode_DFlash2_selector_72h.md) · [NeMo AutoModel 接入](research/selector_72h/NEMO.md) · [断电恢复](research/selector_72h/RECOVERY.md) · [参考实现与测试](research/selector_72h/)。从 A-e3 开始，比较前驱范围与验证感知权重，按剩余时间安排联合续训和严格 greedy 实服对照。执行本轮只用这一入口。
+
 **256 通试验后离线复核**　[OpenCode 首拒统计勘误、selector 净贡献与 OFF 训练优先级](OpenCode_DFlash2_selector_audit.md) · [CPU 复算代码与单测](research/selector_audit/)。只读处理已有重放记录，不调用模型、不启动训练。
 
 **隐式规划蒸馏预检**　[OpenCode 四语 256 通教师配对与 DFlash2 梯度检查](OpenCode_DFlash2_plan_256.md) · [参考代码和配置](research/plan_256/)。仅执行本任务书，复用训练侧电话，检查开思考教师能否帮助预测关思考摘要。权重更新为零，不启动正式训练或扩量。
