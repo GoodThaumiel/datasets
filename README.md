@@ -1,5 +1,7 @@
 # 四语电话摘要数据生成方案与样本
 
+**256 通试验后离线复核**　[OpenCode 首拒统计勘误、selector 净贡献与 OFF 训练优先级](OpenCode_DFlash2_selector_audit.md) · [CPU 复算代码与单测](research/selector_audit/)。只读处理已有重放记录，不调用模型、不启动训练。
+
 **隐式规划蒸馏预检**　[OpenCode 四语 256 通教师配对与 DFlash2 梯度检查](OpenCode_DFlash2_plan_256.md) · [参考代码和配置](research/plan_256/)。仅执行本任务书，复用训练侧电话，检查开思考教师能否帮助预测关思考摘要。权重更新为零，不启动正式训练或扩量。
 
 **v4 试验完成后复核**　[OpenCode P0 推理一致性、统计勘误与 EQ 事实审计](OpenCode_v4_P0_audit.md) 适用于已有部分试验结果的内部环境。只执行该文件，复用现有样本，限定两卡探针和事实标注，不补量或训练。
